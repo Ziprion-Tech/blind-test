@@ -43,3 +43,10 @@ A lightweight, client-side sensory quality control web application for water qua
 ## License
 
 Developed by **Mr Saila Ruidas** in collaboration with **Emergent Lab**
+
+---
+
+## Credits
+
+**Developed by [Ziprion](https://ziprion.com)** — Kolkata, India  
+📩 support@ziprion.com · 🌐 [ziprion.com](https://ziprion.com)
